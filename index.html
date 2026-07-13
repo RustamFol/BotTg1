@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Durak Game</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Шапка игры -->
+    <header class="header">
+        <div class="status-pill">🔥 Козырь: <span id="trump-suit">♠</span></div>
+        <div class="deck-count">Осталось: <span id="cards-left">24</span></div>
+    </header>
+
+    <!-- Игровой стол -->
+    <main class="game-area">
+        <div id="table" class="table-glass">
+            <div class="empty-text">Перетаскивай карту на стол</div>
+        </div>
+    </main>
+
+    <!-- Рука игрока -->
+    <footer class="player-hand">
+        <div id="hand-cards" class="cards-scroll">
+            <!-- Сюда JS будет вставлять карты -->
+        </div>
+        
+        <div class="action-bar">
+            <button class="btn-main" onclick="sendAction('take')">Взять</button>
+            <button class="btn-main btn-success" onclick="sendAction('beat')">Бито</button>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
